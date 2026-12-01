@@ -143,6 +143,12 @@
     "title": "Display Box 24 Buste - Turbo Attax - F1 2026",
     "url": "https://galleryconcept.it/products/display-box-24-buste-turbo-attax-f1-2026"
   },
+  "Gallery Concept|https://galleryconcept.it/products/gift-collection-op-heroines": {
+    "available": true,
+    "site": "Gallery Concept",
+    "title": "Gift Collection OP Heroines",
+    "url": "https://galleryconcept.it/products/gift-collection-op-heroines"
+  },
   "Gallery Concept|https://galleryconcept.it/products/monkey-d-luffy-p-110-one-piece-day-25-jp-psa-10": {
     "available": true,
     "site": "Gallery Concept",
@@ -222,7 +228,7 @@
     "url": "https://galleryconcept.it/products/pre-order-op18-box-di-24-buste-eng"
   },
   "Gallery Concept|https://galleryconcept.it/products/tin-one-piece-card-game-ts-03": {
-    "available": false,
+    "available": true,
     "site": "Gallery Concept",
     "title": "Tin One Piece Card Game - TS-03 ( Tin Singola )",
     "url": "https://galleryconcept.it/products/tin-one-piece-card-game-ts-03"
@@ -1180,6 +1186,12 @@
     "site": "Rumble Store",
     "title": "\"Dragon Ball Super Card Game Fusion World – Box FB-13 (ENG)\" Leggi tutto",
     "url": "https://www.rumble-store.com/carte-collezionabili/dragonball-super-card-game-fusion-world/dragon-ball-super-card-game-fusion-world-box-fb-13-eng"
+  },
+  "Rumble Store|https://www.rumble-store.com/carte-collezionabili/dragonball-super-card-game-fusion-world/dragon-ball-super-card-game-fusion-world-box-fb-14-eng": {
+    "available": null,
+    "site": "Rumble Store",
+    "title": "Dragon Ball Super Card Game Fusion World – Box FB-14 (ENG)",
+    "url": "https://www.rumble-store.com/carte-collezionabili/dragonball-super-card-game-fusion-world/dragon-ball-super-card-game-fusion-world-box-fb-14-eng"
   },
   "Rumble Store|https://www.rumble-store.com/carte-collezionabili/dragonball-super-card-game-fusion-world/dragon-ball-super-card-game-fusion-world-box-special-booster-2026-vol-1-eng": {
     "available": null,
